@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Sepak Bola Senja — Senja FC vs Fajar FC</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #14102a;
+    min-height: 100%;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  canvas {
+    display: block;
+    width: min(960px, 100vw);
+    height: auto;
+    background: #241145;
+  }
+  #status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="960" height="600" aria-label="Sepak Bola Senja: pertandingan 5 lawan 5 antara Senja FC dan Fajar FC"></canvas>
+<p id="status" aria-live="polite">Layar judul Sepak Bola Senja. Tekan Enter untuk kick-off.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
